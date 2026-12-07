@@ -1,0 +1,15 @@
+[project]
+name = "realistic-not-reactive"
+version = "1.0.0"
+description = "Direct/reaction decomposition for scoring learned world models in multi-actor simulators"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.8", "numpy", "scipy", "pandas", "matplotlib"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools]
+packages = ["rfid", "rfid.envs", "rfid.models", "mactor"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

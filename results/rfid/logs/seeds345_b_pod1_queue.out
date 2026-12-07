@@ -1,0 +1,18 @@
+[queue] 11 jobs, 0 skip (output exists), 11 to run on 4 device(s) x 3 slots
+[queue] 16:01:19 done 0 failed 0 running 11 pending 0 | elapsed 1.0 min, avg job nan min, eta nan min
+[queue] 16:02:19 done 0 failed 0 running 11 pending 0 | elapsed 2.0 min, avg job nan min, eta nan min
+[queue] 16:03:19 done 0 failed 0 running 11 pending 0 | elapsed 3.0 min, avg job nan min, eta nan min
+[queue] 16:04:19 done 0 failed 0 running 11 pending 0 | elapsed 4.0 min, avg job nan min, eta nan min
+[queue] 16:05:19 done 0 failed 0 running 11 pending 0 | elapsed 5.0 min, avg job nan min, eta nan min
+[queue] 16:06:19 done 0 failed 0 running 11 pending 0 | elapsed 6.0 min, avg job nan min, eta nan min
+[queue] 16:07:19 done 0 failed 0 running 11 pending 0 | elapsed 7.0 min, avg job nan min, eta nan min
+[queue] 16:08:19 done 0 failed 0 running 11 pending 0 | elapsed 8.0 min, avg job nan min, eta nan min
+[queue] 16:09:19 done 0 failed 0 running 11 pending 0 | elapsed 9.0 min, avg job nan min, eta nan min
+[queue] 16:10:19 done 0 failed 0 running 11 pending 0 | elapsed 10.0 min, avg job nan min, eta nan min
+[queue] 16:11:19 done 0 failed 0 running 11 pending 0 | elapsed 11.0 min, avg job nan min, eta nan min
+[queue] 16:12:19 done 0 failed 0 running 11 pending 0 | elapsed 12.0 min, avg job nan min, eta nan min
+[queue] 16:13:19 done 0 failed 0 running 11 pending 0 | elapsed 13.0 min, avg job nan min, eta nan min
+[queue] 16:14:19 done 0 failed 0 running 11 pending 0 | elapsed 14.0 min, avg job nan min, eta nan min
+[queue] 16:15:19 done 2 failed 0 running 9 pending 0 | elapsed 15.0 min, avg job 14.1 min, eta 10.6 min
+[queue] 16:16:19 done 8 failed 0 running 3 pending 0 | elapsed 16.0 min, avg job 15.1 min, eta 3.8 min
+[queue] 16:17:13 done 11 failed 0 running 0 pending 0 | elapsed 16.9 min, avg job 15.6 min, eta 0.0 min

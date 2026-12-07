@@ -1,0 +1,14 @@
+{
+ "arena": {
+  "regret": 0.5207667482558274,
+  "n_test_sets": 9
+ },
+ "market": {
+  "regret": 0.4874150330943297,
+  "n_test_sets": 9
+ },
+ "traffic": {
+  "regret": 0.3997139609482182,
+  "n_test_sets": 9
+ }
+}

@@ -1,0 +1,74 @@
+[queue] 136 jobs, 0 skip (output exists), 136 to run on 4 device(s) x 5 slots
+[queue] 16:01:19 done 0 failed 0 running 20 pending 116 | elapsed 1.0 min, avg job nan min, eta nan min
+[queue] 16:02:19 done 0 failed 0 running 20 pending 116 | elapsed 2.0 min, avg job nan min, eta nan min
+[queue] 16:03:19 done 0 failed 0 running 20 pending 116 | elapsed 3.0 min, avg job nan min, eta nan min
+[queue] 16:04:19 done 0 failed 0 running 20 pending 116 | elapsed 4.0 min, avg job nan min, eta nan min
+[queue] 16:05:19 done 0 failed 0 running 20 pending 116 | elapsed 5.0 min, avg job nan min, eta nan min
+[queue] 16:06:19 done 0 failed 0 running 20 pending 116 | elapsed 6.0 min, avg job nan min, eta nan min
+[queue] FAILED rc=1 results/rfid/grid/traffic__ar__m__c4__r0.5__k2__e1.0__s5.json
+[queue] FAILED rc=1 results/rfid/grid/traffic__ar__m__c4__r0.5__k2__e1.0__s4.json
+[queue] 16:07:19 done 0 failed 2 running 20 pending 114 | elapsed 7.0 min, avg job nan min, eta nan min
+[queue] FAILED rc=1 results/rfid/grid/traffic__ar__m__c4__r1.0__k2__e1.0__s5.json
+[queue] 16:08:19 done 0 failed 3 running 20 pending 113 | elapsed 8.0 min, avg job nan min, eta nan min
+[queue] 16:09:19 done 0 failed 3 running 20 pending 113 | elapsed 9.0 min, avg job nan min, eta nan min
+[queue] 16:10:19 done 0 failed 3 running 20 pending 113 | elapsed 10.0 min, avg job nan min, eta nan min
+[queue] 16:11:19 done 2 failed 3 running 20 pending 111 | elapsed 11.0 min, avg job 10.1 min, eta 66.4 min
+[queue] 16:12:19 done 5 failed 3 running 20 pending 108 | elapsed 12.0 min, avg job 10.8 min, eta 69.1 min
+[queue] 16:13:19 done 8 failed 3 running 20 pending 105 | elapsed 13.0 min, avg job 11.4 min, eta 71.0 min
+[queue] 16:14:19 done 8 failed 3 running 20 pending 105 | elapsed 14.0 min, avg job 11.4 min, eta 71.0 min
+[queue] 16:15:19 done 9 failed 3 running 20 pending 104 | elapsed 15.0 min, avg job 11.7 min, eta 72.6 min
+[queue] 16:16:19 done 10 failed 3 running 20 pending 103 | elapsed 16.0 min, avg job 12.1 min, eta 74.7 min
+[queue] 16:17:19 done 14 failed 3 running 20 pending 99 | elapsed 17.0 min, avg job 13.4 min, eta 79.9 min
+[queue] 16:18:19 done 17 failed 3 running 20 pending 96 | elapsed 18.0 min, avg job 14.2 min, eta 82.4 min
+[queue] 16:19:19 done 17 failed 3 running 20 pending 96 | elapsed 19.0 min, avg job 14.2 min, eta 82.4 min
+[queue] 16:20:19 done 18 failed 3 running 19 pending 96 | elapsed 20.0 min, avg job 14.2 min, eta 81.5 min
+[queue] 16:21:19 done 18 failed 3 running 20 pending 95 | elapsed 21.0 min, avg job 14.2 min, eta 81.5 min
+[queue] 16:22:19 done 19 failed 3 running 20 pending 94 | elapsed 22.0 min, avg job 14.2 min, eta 80.9 min
+[queue] 16:23:19 done 21 failed 3 running 20 pending 92 | elapsed 23.0 min, avg job 13.9 min, eta 77.7 min
+[queue] 16:24:19 done 23 failed 3 running 20 pending 90 | elapsed 24.0 min, avg job 13.8 min, eta 75.9 min
+[queue] 16:25:19 done 25 failed 3 running 20 pending 88 | elapsed 25.0 min, avg job 13.9 min, eta 74.9 min
+[queue] 16:26:19 done 26 failed 3 running 20 pending 87 | elapsed 26.0 min, avg job 13.7 min, eta 73.5 min
+[queue] 16:27:19 done 31 failed 3 running 20 pending 82 | elapsed 27.0 min, avg job 13.7 min, eta 69.6 min
+[queue] 16:28:19 done 35 failed 3 running 20 pending 78 | elapsed 28.0 min, avg job 13.2 min, eta 64.7 min
+[queue] FAILED rc=1 results/rfid/grid/arena__ar__s__c4__r0.25__k2__e1.0__s4.json
+[queue] FAILED rc=1 results/rfid/grid/arena__ar__s__c4__r0.5__k2__e1.0__s4.json
+[queue] FAILED rc=1 results/rfid/grid/arena__ar__s__c4__r1.0__k2__e1.0__s4.json
+[queue] 16:29:19 done 35 failed 6 running 20 pending 75 | elapsed 29.0 min, avg job 13.2 min, eta 62.7 min
+[queue] 16:30:19 done 40 failed 6 running 20 pending 70 | elapsed 30.0 min, avg job 12.8 min, eta 57.4 min
+[queue] 16:31:20 done 40 failed 6 running 20 pending 70 | elapsed 31.0 min, avg job 12.8 min, eta 57.4 min
+[queue] 16:32:20 done 40 failed 6 running 20 pending 70 | elapsed 32.0 min, avg job 12.8 min, eta 57.4 min
+[queue] 16:33:20 done 40 failed 6 running 20 pending 70 | elapsed 33.0 min, avg job 12.8 min, eta 57.4 min
+[queue] 16:34:20 done 48 failed 6 running 20 pending 62 | elapsed 34.0 min, avg job 11.9 min, eta 48.6 min
+[queue] 16:35:20 done 51 failed 6 running 18 pending 61 | elapsed 35.0 min, avg job 11.7 min, eta 46.0 min
+[queue] 16:36:20 done 54 failed 6 running 20 pending 56 | elapsed 36.0 min, avg job 11.4 min, eta 43.3 min
+[queue] 16:37:20 done 55 failed 6 running 20 pending 55 | elapsed 37.0 min, avg job 11.3 min, eta 42.5 min
+[queue] 16:38:20 done 59 failed 6 running 20 pending 51 | elapsed 38.0 min, avg job 11.2 min, eta 39.6 min
+[queue] 16:39:20 done 63 failed 6 running 20 pending 47 | elapsed 39.0 min, avg job 10.9 min, eta 36.4 min
+[queue] 16:40:20 done 63 failed 6 running 20 pending 47 | elapsed 40.0 min, avg job 10.9 min, eta 36.4 min
+[queue] 16:41:20 done 71 failed 6 running 19 pending 40 | elapsed 41.0 min, avg job 10.3 min, eta 30.4 min
+[queue] 16:42:20 done 75 failed 6 running 20 pending 35 | elapsed 42.0 min, avg job 10.1 min, eta 27.8 min
+[queue] 16:43:20 done 76 failed 6 running 20 pending 34 | elapsed 43.0 min, avg job 10.1 min, eta 27.1 min
+[queue] 16:44:20 done 76 failed 6 running 20 pending 34 | elapsed 44.0 min, avg job 10.1 min, eta 27.1 min
+[queue] 16:45:20 done 78 failed 6 running 20 pending 32 | elapsed 45.0 min, avg job 10.0 min, eta 25.9 min
+[queue] 16:46:20 done 82 failed 6 running 20 pending 28 | elapsed 46.0 min, avg job 9.8 min, eta 23.5 min
+[queue] 16:47:20 done 83 failed 6 running 20 pending 27 | elapsed 47.0 min, avg job 9.8 min, eta 23.0 min
+[queue] 16:48:20 done 87 failed 6 running 20 pending 23 | elapsed 48.0 min, avg job 9.7 min, eta 20.8 min
+[queue] 16:49:20 done 89 failed 6 running 20 pending 21 | elapsed 49.0 min, avg job 9.6 min, eta 19.8 min
+[queue] 16:50:20 done 92 failed 6 running 20 pending 18 | elapsed 50.0 min, avg job 9.6 min, eta 18.3 min
+[queue] 16:51:20 done 94 failed 6 running 20 pending 16 | elapsed 51.0 min, avg job 9.6 min, eta 17.3 min
+[queue] 16:52:20 done 95 failed 6 running 20 pending 15 | elapsed 52.0 min, avg job 9.6 min, eta 16.8 min
+[queue] 16:53:20 done 97 failed 6 running 20 pending 13 | elapsed 53.0 min, avg job 9.6 min, eta 15.8 min
+[queue] 16:54:20 done 99 failed 6 running 20 pending 11 | elapsed 54.0 min, avg job 9.6 min, eta 14.8 min
+[queue] 16:55:20 done 100 failed 6 running 20 pending 10 | elapsed 55.0 min, avg job 9.6 min, eta 14.3 min
+[queue] 16:56:20 done 103 failed 6 running 20 pending 7 | elapsed 56.0 min, avg job 9.5 min, eta 12.8 min
+[queue] 16:57:20 done 108 failed 6 running 20 pending 2 | elapsed 57.0 min, avg job 9.5 min, eta 10.4 min
+[queue] 16:58:20 done 112 failed 6 running 18 pending 0 | elapsed 58.0 min, avg job 9.4 min, eta 8.5 min
+[queue] FAILED rc=1 results/rfid/grid/traffic__ar__s__c4__r1.0__k2__e1.0__s5.json
+[queue] 16:59:20 done 117 failed 7 running 12 pending 0 | elapsed 59.0 min, avg job 9.2 min, eta 5.5 min
+[queue] 17:00:20 done 119 failed 7 running 10 pending 0 | elapsed 60.0 min, avg job 9.2 min, eta 4.6 min
+[queue] 17:01:20 done 123 failed 7 running 6 pending 0 | elapsed 61.0 min, avg job 9.1 min, eta 2.7 min
+[queue] 17:02:20 done 124 failed 7 running 5 pending 0 | elapsed 62.0 min, avg job 9.1 min, eta 2.3 min
+[queue] 17:03:20 done 128 failed 7 running 1 pending 0 | elapsed 63.0 min, avg job 9.0 min, eta 0.5 min
+[queue] 17:04:20 done 128 failed 7 running 1 pending 0 | elapsed 64.0 min, avg job 9.0 min, eta 0.5 min
+[queue] 17:05:20 done 128 failed 7 running 1 pending 0 | elapsed 65.0 min, avg job 9.0 min, eta 0.5 min
+[queue] 17:05:30 done 129 failed 7 running 0 pending 0 | elapsed 65.2 min, avg job 9.0 min, eta 0.0 min

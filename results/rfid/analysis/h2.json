@@ -1,0 +1,68 @@
+{
+  "description": "alpha > beta sign test; and horizon split: per run, h is R-dominated if the true reaction carries more than half of the true total-effect energy on the others group at that step (rms_R_h^2 / rms_T_h^2 > 0.5, from the dataset's effect_shares_h; D is not stored per h, so this is the operational proxy for 'R exceeds D' assuming D and R roughly orthogonal), else D-dominated. Statistic: mean total_nmse_h_bc[others] over R-dominated steps minus over D-dominated steps; one-sided sign test that it is > 0.",
+  "per_domain": {
+    "arena": {
+      "alpha_gt_beta": {
+        "n": 189,
+        "n_alpha_gt_beta": 168,
+        "median_alpha_minus_beta": 0.1492009477246524,
+        "p_one_sided": 5.7391177179754445e-30
+      },
+      "R_vs_D_dominated_steps": {
+        "n": 189,
+        "n_runs_without_both_step_types": 0,
+        "n_Rdom_gt_Ddom": 157,
+        "median_diff": 0.4947092643888723,
+        "mean_n_Rdom_steps": 5.111111111111111,
+        "mean_n_Ddom_steps": 10.88888888888889,
+        "p_one_sided": 2.6319750037148093e-21
+      },
+      "verdict": "supported (both parts)"
+    },
+    "market": {
+      "alpha_gt_beta": {
+        "n": 189,
+        "n_alpha_gt_beta": 185,
+        "median_alpha_minus_beta": 0.06857357585195348,
+        "p_one_sided": 6.706295130232871e-50
+      },
+      "R_vs_D_dominated_steps": {
+        "n": 189,
+        "n_runs_without_both_step_types": 0,
+        "n_Rdom_gt_Ddom": 189,
+        "median_diff": 0.43579391204939144,
+        "mean_n_Rdom_steps": 12.0,
+        "mean_n_Ddom_steps": 4.0,
+        "p_one_sided": 1.2744735289059618e-57
+      },
+      "verdict": "supported (both parts)"
+    },
+    "traffic": {
+      "alpha_gt_beta": {
+        "n": 189,
+        "n_alpha_gt_beta": 128,
+        "median_alpha_minus_beta": 0.07024372959051683,
+        "p_one_sided": 6.183755033734789e-07
+      },
+      "R_vs_D_dominated_steps": {
+        "n": 189,
+        "n_runs_without_both_step_types": 0,
+        "n_Rdom_gt_Ddom": 104,
+        "median_diff": 0.013318240629516365,
+        "mean_n_Rdom_steps": 12.0,
+        "mean_n_Ddom_steps": 4.0,
+        "p_one_sided": 0.0951457420729552
+      },
+      "verdict": "alpha > beta supported; horizon-split part not supported"
+    }
+  },
+  "decision": {
+    "rule": "Per domain, one-sided exact sign tests at 0.05: alpha > beta over main-grid runs, and total-effect NMSE on R-dominated steps > on D-dominated steps.",
+    "verdicts": {
+      "arena": "supported (both parts)",
+      "market": "supported (both parts)",
+      "traffic": "alpha > beta supported; horizon-split part not supported"
+    }
+  },
+  "provisional": false
+}

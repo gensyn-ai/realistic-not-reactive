@@ -1,0 +1,261 @@
+{
+  "description": "Kendall tau-b between realism and react_nmse_bc (others group), per domain, on main-grid runs. Each metric is converted to percentile ranks within each reactivity level, then pooled across levels. Lower is better for all metrics, so tau > 0 = realism predicts reaction fidelity. mean_rank = mean of the three realism ranks. CI: percentile bootstrap resampling runs within reactivity level (within domain).",
+  "primary": {
+    "arena": {
+      "n_runs": 189,
+      "n_dropped_nan_react": 0,
+      "n_per_reactivity": {
+        "0.25": 63,
+        "0.5": 63,
+        "1.0": 63
+      },
+      "fact_nmse": {
+        "tau": -0.0042100472207999085,
+        "ci": [
+          -0.10406012718959975,
+          0.08850001586655859
+        ]
+      },
+      "ade_8": {
+        "tau": 0.028616942595437216,
+        "ci": [
+          -0.07097675341133611,
+          0.1317185539805073
+        ]
+      },
+      "dist_w1": {
+        "tau": 0.1377937076861808,
+        "ci": [
+          0.023217706635030484,
+          0.24009237532443198
+        ]
+      },
+      "mean_rank": {
+        "tau": 0.07100510659041778,
+        "ci": [
+          -0.02765569099223467,
+          0.16264566037919476
+        ]
+      }
+    },
+    "market": {
+      "n_runs": 189,
+      "n_dropped_nan_react": 0,
+      "n_per_reactivity": {
+        "0.25": 63,
+        "0.5": 63,
+        "1.0": 63
+      },
+      "fact_nmse": {
+        "tau": 0.27649769585253453,
+        "ci": [
+          0.19152165199956672,
+          0.35285885191553096
+        ]
+      },
+      "ade_8": {
+        "tau": 0.5065141946862376,
+        "ci": [
+          0.4279934536915536,
+          0.5686116739358127
+        ]
+      },
+      "dist_w1": {
+        "tau": 0.3810661660124025,
+        "ci": [
+          0.29215630995337927,
+          0.4544539312370499
+        ]
+      },
+      "mean_rank": {
+        "tau": 0.41695838645781697,
+        "ci": [
+          0.342821308829391,
+          0.48789880851791784
+        ]
+      }
+    },
+    "traffic": {
+      "n_runs": 189,
+      "n_dropped_nan_react": 0,
+      "n_per_reactivity": {
+        "0.25": 63,
+        "0.5": 63,
+        "1.0": 63
+      },
+      "fact_nmse": {
+        "tau": 0.21767081982135741,
+        "ci": [
+          0.11138828355022014,
+          0.30930146648347573
+        ]
+      },
+      "ade_8": {
+        "tau": 0.317574102520339,
+        "ci": [
+          0.21075255343799598,
+          0.40380666550926086
+        ]
+      },
+      "dist_w1": {
+        "tau": 0.2597712920293565,
+        "ci": [
+          0.16146188100403178,
+          0.34470658699929335
+        ]
+      },
+      "mean_rank": {
+        "tau": 0.29544927253264675,
+        "ci": [
+          0.18684081665552052,
+          0.385075447959024
+        ]
+      }
+    }
+  },
+  "secondary": {
+    "arena": {
+      "total_nmse_bc_others": {
+        "tau_mean_rank": 0.0746376620035167,
+        "ci": [
+          -0.02491504819616103,
+          0.16744889276125446
+        ],
+        "n": 189,
+        "orientation": "as is"
+      },
+      "regret": {
+        "tau_mean_rank": 0.4671806813315178,
+        "ci": [
+          0.3888128091314209,
+          0.5227164006524657
+        ],
+        "n": 189,
+        "orientation": "as is"
+      },
+      "rank_spearman": {
+        "tau_mean_rank": 0.5214419778146828,
+        "ci": [
+          0.4478447342711792,
+          0.5713965920408229
+        ],
+        "n": 189,
+        "orientation": "negated"
+      }
+    },
+    "market": {
+      "total_nmse_bc_others": {
+        "tau_mean_rank": 0.4345635485120151,
+        "ci": [
+          0.3645274209879867,
+          0.5106132693192995
+        ],
+        "n": 189,
+        "orientation": "as is"
+      },
+      "regret": {
+        "tau_mean_rank": 0.470909689527134,
+        "ci": [
+          0.40073814547622955,
+          0.540838293064884
+        ],
+        "n": 189,
+        "orientation": "as is"
+      },
+      "rank_spearman": {
+        "tau_mean_rank": 0.4719887155885204,
+        "ci": [
+          0.4097238262340434,
+          0.5376481391157095
+        ],
+        "n": 189,
+        "orientation": "negated"
+      }
+    },
+    "traffic": {
+      "total_nmse_bc_others": {
+        "tau_mean_rank": 0.3263399902450742,
+        "ci": [
+          0.20707588987324452,
+          0.42497795712832176
+        ],
+        "n": 189,
+        "orientation": "as is"
+      },
+      "regret": {
+        "tau_mean_rank": 0.6102052436355607,
+        "ci": [
+          0.5335586759745561,
+          0.6695643175775159
+        ],
+        "n": 189,
+        "orientation": "as is"
+      },
+      "rank_spearman": {
+        "tau_mean_rank": 0.5793713103306929,
+        "ci": [
+          0.5015448584990839,
+          0.6478968426718158
+        ],
+        "n": 189,
+        "orientation": "negated"
+      }
+    }
+  },
+  "per_level_exploratory": {
+    "arena": {
+      "0.25": {
+        "n": 63,
+        "tau_mean_rank": 0.06994152706749224
+      },
+      "0.5": {
+        "n": 63,
+        "tau_mean_rank": 0.0697615897303506
+      },
+      "1.0": {
+        "n": 63,
+        "tau_mean_rank": 0.05912646415364827
+      }
+    },
+    "market": {
+      "0.25": {
+        "n": 63,
+        "tau_mean_rank": 0.39907739572481166
+      },
+      "0.5": {
+        "n": 63,
+        "tau_mean_rank": 0.43235088975734903
+      },
+      "1.0": {
+        "n": 63,
+        "tau_mean_rank": 0.42703256748545443
+      }
+    },
+    "traffic": {
+      "0.25": {
+        "n": 63,
+        "tau_mean_rank": 0.27167805915773824
+      },
+      "0.5": {
+        "n": 63,
+        "tau_mean_rank": 0.35696111972811334
+      },
+      "1.0": {
+        "n": 63,
+        "tau_mean_rank": 0.24717528876113545
+      }
+    }
+  },
+  "decision": {
+    "rule": "H1 supported if tau(mean_rank, react_nmse_bc) < 0.5 in >= 2 of 3 domains; stop rule (H1 rejected, headline dropped) if tau > 0.7 in all 3 domains.",
+    "taus_mean_rank": {
+      "arena": 0.07100510659041778,
+      "market": 0.41695838645781697,
+      "traffic": 0.29544927253264675
+    },
+    "n_domains_tau_lt_0.5": 3,
+    "verdict": "supported",
+    "stop_rule_triggered": false
+  },
+  "provisional": false
+}

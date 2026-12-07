@@ -1,0 +1,23 @@
+[queue] 7 jobs, 0 skip (output exists), 7 to run on 4 device(s) x 1 slots
+[queue] 18:03:00 done 0 failed 0 running 4 pending 3 | elapsed 1.0 min, avg job nan min, eta nan min
+[queue] 18:04:00 done 0 failed 0 running 4 pending 3 | elapsed 2.0 min, avg job nan min, eta nan min
+[queue] 18:05:00 done 0 failed 0 running 4 pending 3 | elapsed 3.0 min, avg job nan min, eta nan min
+[queue] 18:06:00 done 0 failed 0 running 4 pending 3 | elapsed 4.0 min, avg job nan min, eta nan min
+[queue] 18:07:00 done 0 failed 0 running 4 pending 3 | elapsed 5.0 min, avg job nan min, eta nan min
+[queue] 18:08:00 done 0 failed 0 running 4 pending 3 | elapsed 6.0 min, avg job nan min, eta nan min
+[queue] 18:09:00 done 0 failed 0 running 4 pending 3 | elapsed 7.0 min, avg job nan min, eta nan min
+[queue] 18:10:00 done 0 failed 0 running 4 pending 3 | elapsed 8.0 min, avg job nan min, eta nan min
+[queue] 18:11:00 done 0 failed 0 running 4 pending 3 | elapsed 9.0 min, avg job nan min, eta nan min
+[queue] 18:12:00 done 2 failed 0 running 4 pending 1 | elapsed 10.0 min, avg job 9.8 min, eta 12.3 min
+[queue] 18:13:00 done 4 failed 0 running 3 pending 0 | elapsed 11.0 min, avg job 10.1 min, eta 7.6 min
+[queue] 18:14:00 done 4 failed 0 running 3 pending 0 | elapsed 12.0 min, avg job 10.1 min, eta 7.6 min
+[queue] 18:15:00 done 4 failed 0 running 3 pending 0 | elapsed 13.0 min, avg job 10.1 min, eta 7.6 min
+[queue] 18:16:00 done 4 failed 0 running 3 pending 0 | elapsed 14.0 min, avg job 10.1 min, eta 7.6 min
+[queue] 18:17:00 done 4 failed 0 running 3 pending 0 | elapsed 15.0 min, avg job 10.1 min, eta 7.6 min
+[queue] 18:18:00 done 4 failed 0 running 3 pending 0 | elapsed 16.0 min, avg job 10.1 min, eta 7.6 min
+[queue] 18:19:00 done 5 failed 0 running 2 pending 0 | elapsed 17.0 min, avg job 9.4 min, eta 4.7 min
+[queue] 18:20:00 done 6 failed 0 running 1 pending 0 | elapsed 18.0 min, avg job 9.0 min, eta 2.3 min
+[queue] 18:21:00 done 6 failed 0 running 1 pending 0 | elapsed 19.0 min, avg job 9.0 min, eta 2.3 min
+[queue] 18:22:00 done 6 failed 0 running 1 pending 0 | elapsed 20.0 min, avg job 9.0 min, eta 2.3 min
+[queue] 18:23:00 done 6 failed 0 running 1 pending 0 | elapsed 21.0 min, avg job 9.0 min, eta 2.3 min
+[queue] 18:23:08 done 7 failed 0 running 0 pending 0 | elapsed 21.1 min, avg job 9.4 min, eta 0.0 min

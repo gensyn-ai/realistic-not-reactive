@@ -1,0 +1,810 @@
+{
+  "description": "Effect-size grid (size m, C 4, reactivity 1, delay 2). Per domain and family: mean beta over seeds at each ego_strength multiplier; threshold = smallest multiplier at which mean beta reaches 0.5 x its max over multipliers (log-linear interpolation between grid points). Kendall tau of beta vs multiplier over runs as a monotonicity summary. Descriptive only.",
+  "per_domain": {
+    "arena": {
+      "det": {
+        "n": 15,
+        "by_mult": [
+          {
+            "strength_mult": 0.1,
+            "mean": 0.38545522200273913,
+            "std": 0.022932841548670313,
+            "count": 3
+          },
+          {
+            "strength_mult": 0.25,
+            "mean": 0.41770450618025196,
+            "std": 0.013929072610258197,
+            "count": 3
+          },
+          {
+            "strength_mult": 0.5,
+            "mean": 0.4756325728793662,
+            "std": 0.0199802200650553,
+            "count": 3
+          },
+          {
+            "strength_mult": 1.0,
+            "mean": 0.49397472082404503,
+            "std": 0.021398003165627746,
+            "count": 3
+          },
+          {
+            "strength_mult": 2.0,
+            "mean": 0.4365128713203106,
+            "std": 0.02191672443935485,
+            "count": 3
+          }
+        ],
+        "threshold_mult": null,
+        "threshold_note": "already >= 0.5 max at the smallest multiplier (0.1): threshold below grid",
+        "tau_beta_vs_mult": 0.4731969398837485
+      },
+      "ar": {
+        "n": 15,
+        "by_mult": [
+          {
+            "strength_mult": 0.1,
+            "mean": 0.23237610790517152,
+            "std": 0.02697652975820345,
+            "count": 3
+          },
+          {
+            "strength_mult": 0.25,
+            "mean": 0.25313432072128106,
+            "std": 0.04182876220804375,
+            "count": 3
+          },
+          {
+            "strength_mult": 0.5,
+            "mean": 0.30682906536868665,
+            "std": 0.036588293997808025,
+            "count": 3
+          },
+          {
+            "strength_mult": 1.0,
+            "mean": 0.3068449694915059,
+            "std": 0.06550287777175877,
+            "count": 3
+          },
+          {
+            "strength_mult": 2.0,
+            "mean": 0.3505813436741363,
+            "std": 0.05391259304596409,
+            "count": 3
+          }
+        ],
+        "threshold_mult": null,
+        "threshold_note": "already >= 0.5 max at the smallest multiplier (0.1): threshold below grid",
+        "tau_beta_vs_mult": 0.5966396198534221
+      },
+      "diff": {
+        "n": 15,
+        "by_mult": [
+          {
+            "strength_mult": 0.1,
+            "mean": 0.26813355866255906,
+            "std": 0.007800496550710579,
+            "count": 3
+          },
+          {
+            "strength_mult": 0.25,
+            "mean": 0.33296799273607836,
+            "std": 0.023498978099911427,
+            "count": 3
+          },
+          {
+            "strength_mult": 0.5,
+            "mean": 0.3427275895779513,
+            "std": 0.02863523712345589,
+            "count": 3
+          },
+          {
+            "strength_mult": 1.0,
+            "mean": 0.33871768988178225,
+            "std": 0.03702035084764844,
+            "count": 3
+          },
+          {
+            "strength_mult": 2.0,
+            "mean": 0.3412313825814944,
+            "std": 0.011712055049195088,
+            "count": 3
+          }
+        ],
+        "threshold_mult": null,
+        "threshold_note": "already >= 0.5 max at the smallest multiplier (0.1): threshold below grid",
+        "tau_beta_vs_mult": 0.39090181990396616
+      },
+      "rssm": {
+        "n": 15,
+        "by_mult": [
+          {
+            "strength_mult": 0.1,
+            "mean": 0.019554164262687693,
+            "std": 0.0027205653477006247,
+            "count": 3
+          },
+          {
+            "strength_mult": 0.25,
+            "mean": 0.014873573696572176,
+            "std": 0.003689358913139821,
+            "count": 3
+          },
+          {
+            "strength_mult": 0.5,
+            "mean": 0.011510850519393238,
+            "std": 0.0035969387410566735,
+            "count": 3
+          },
+          {
+            "strength_mult": 1.0,
+            "mean": 0.0058502912140212795,
+            "std": 0.0003589395212133912,
+            "count": 3
+          },
+          {
+            "strength_mult": 2.0,
+            "mean": 0.004286424568879939,
+            "std": 0.001742012113451859,
+            "count": 3
+          }
+        ],
+        "threshold_mult": null,
+        "threshold_note": "already >= 0.5 max at the smallest multiplier (0.1): threshold below grid",
+        "tau_beta_vs_mult": -0.8229511997978236
+      },
+      "jepa": {
+        "n": 15,
+        "by_mult": [
+          {
+            "strength_mult": 0.1,
+            "mean": 0.22500630839219826,
+            "std": 0.033201354597267106,
+            "count": 3
+          },
+          {
+            "strength_mult": 0.25,
+            "mean": 0.2496445827698246,
+            "std": 0.049863271077575176,
+            "count": 3
+          },
+          {
+            "strength_mult": 0.5,
+            "mean": 0.33287772452972814,
+            "std": 0.012562488986054669,
+            "count": 3
+          },
+          {
+            "strength_mult": 1.0,
+            "mean": 0.26592001080385824,
+            "std": 0.034146169257968276,
+            "count": 3
+          },
+          {
+            "strength_mult": 2.0,
+            "mean": 0.3293711628423918,
+            "std": 0.04385812815219494,
+            "count": 3
+          }
+        ],
+        "threshold_mult": null,
+        "threshold_note": "already >= 0.5 max at the smallest multiplier (0.1): threshold below grid",
+        "tau_beta_vs_mult": 0.4526231598888029
+      },
+      "jepa_idm": {
+        "n": 15,
+        "by_mult": [
+          {
+            "strength_mult": 0.1,
+            "mean": 0.23873115781212587,
+            "std": 0.04337053744290683,
+            "count": 3
+          },
+          {
+            "strength_mult": 0.25,
+            "mean": 0.24468443661291317,
+            "std": 0.03404076267669458,
+            "count": 3
+          },
+          {
+            "strength_mult": 0.5,
+            "mean": 0.3345937107872395,
+            "std": 0.010027410007068964,
+            "count": 3
+          },
+          {
+            "strength_mult": 1.0,
+            "mean": 0.26770957798125444,
+            "std": 0.03691598613929422,
+            "count": 3
+          },
+          {
+            "strength_mult": 2.0,
+            "mean": 0.35662131832935123,
+            "std": 0.04005747332857251,
+            "count": 3
+          }
+        ],
+        "threshold_mult": null,
+        "threshold_note": "already >= 0.5 max at the smallest multiplier (0.1): threshold below grid",
+        "tau_beta_vs_mult": 0.5143444998736397
+      },
+      "ebm": {
+        "n": 15,
+        "by_mult": [
+          {
+            "strength_mult": 0.1,
+            "mean": 0.0450753891656429,
+            "std": 0.010024207276157769,
+            "count": 3
+          },
+          {
+            "strength_mult": 0.25,
+            "mean": 0.029700975591648072,
+            "std": 0.012367730534299952,
+            "count": 3
+          },
+          {
+            "strength_mult": 0.5,
+            "mean": 0.01754170819953414,
+            "std": 0.0030956541690301295,
+            "count": 3
+          },
+          {
+            "strength_mult": 1.0,
+            "mean": 0.021670094892833797,
+            "std": 0.0062135345686698765,
+            "count": 3
+          },
+          {
+            "strength_mult": 2.0,
+            "mean": 0.03313893839569982,
+            "std": 0.00834558111448296,
+            "count": 3
+          }
+        ],
+        "threshold_mult": null,
+        "threshold_note": "already >= 0.5 max at the smallest multiplier (0.1): threshold below grid",
+        "tau_beta_vs_mult": -0.26745913993429266
+      }
+    },
+    "market": {
+      "det": {
+        "n": 15,
+        "by_mult": [
+          {
+            "strength_mult": 0.1,
+            "mean": 0.008003865858814031,
+            "std": 0.0025531817110094495,
+            "count": 3
+          },
+          {
+            "strength_mult": 0.25,
+            "mean": 0.02614057308119865,
+            "std": 0.004566241799907843,
+            "count": 3
+          },
+          {
+            "strength_mult": 0.5,
+            "mean": 0.06021517656990192,
+            "std": 0.006346139799365709,
+            "count": 3
+          },
+          {
+            "strength_mult": 1.0,
+            "mean": 0.12419828717958832,
+            "std": 0.004362704866590218,
+            "count": 3
+          },
+          {
+            "strength_mult": 2.0,
+            "mean": 0.10474608098861304,
+            "std": 0.01706886530423595,
+            "count": 3
+          }
+        ],
+        "threshold_mult": 0.51030962399385,
+        "threshold_note": "interpolated",
+        "tau_beta_vs_mult": 0.7818036398079323
+      },
+      "ar": {
+        "n": 15,
+        "by_mult": [
+          {
+            "strength_mult": 0.1,
+            "mean": 0.0140201261071604,
+            "std": 0.00613162147917881,
+            "count": 3
+          },
+          {
+            "strength_mult": 0.25,
+            "mean": 0.03111647344775126,
+            "std": 0.005985993870820596,
+            "count": 3
+          },
+          {
+            "strength_mult": 0.5,
+            "mean": 0.06565793247308173,
+            "std": 0.005663637280904259,
+            "count": 3
+          },
+          {
+            "strength_mult": 1.0,
+            "mean": 0.116584595479521,
+            "std": 0.016217140817804985,
+            "count": 3
+          },
+          {
+            "strength_mult": 2.0,
+            "mean": 0.11720270078812593,
+            "std": 0.021801404217358655,
+            "count": 3
+          }
+        ],
+        "threshold_mult": 0.4339819335211791,
+        "threshold_note": "interpolated",
+        "tau_beta_vs_mult": 0.8229511997978236
+      },
+      "diff": {
+        "n": 15,
+        "by_mult": [
+          {
+            "strength_mult": 0.1,
+            "mean": 0.008656340124389494,
+            "std": 0.001901880172416521,
+            "count": 3
+          },
+          {
+            "strength_mult": 0.25,
+            "mean": 0.0314429865672839,
+            "std": 0.00343730938653059,
+            "count": 3
+          },
+          {
+            "strength_mult": 0.5,
+            "mean": 0.08401881808688827,
+            "std": 0.008794980878569475,
+            "count": 3
+          },
+          {
+            "strength_mult": 1.0,
+            "mean": 0.15405517964940563,
+            "std": 0.004331924956476634,
+            "count": 3
+          },
+          {
+            "strength_mult": 2.0,
+            "mean": 0.1624982951244389,
+            "std": 0.009307522249727258,
+            "count": 3
+          }
+        ],
+        "threshold_mult": 0.48207197327437024,
+        "threshold_note": "interpolated",
+        "tau_beta_vs_mult": 0.8846725397826604
+      },
+      "rssm": {
+        "n": 15,
+        "by_mult": [
+          {
+            "strength_mult": 0.1,
+            "mean": 0.005250731587701386,
+            "std": 0.0013823011832518114,
+            "count": 3
+          },
+          {
+            "strength_mult": 0.25,
+            "mean": 0.016921219758037356,
+            "std": 0.002714562558759763,
+            "count": 3
+          },
+          {
+            "strength_mult": 0.5,
+            "mean": 0.04913221948568047,
+            "std": 0.0039020235763571826,
+            "count": 3
+          },
+          {
+            "strength_mult": 1.0,
+            "mean": 0.11425462065568544,
+            "std": 0.018283235981524083,
+            "count": 3
+          },
+          {
+            "strength_mult": 2.0,
+            "mean": 0.12422011918312666,
+            "std": 0.0022053059652332734,
+            "count": 3
+          }
+        ],
+        "threshold_mult": 0.574064126215058,
+        "threshold_note": "interpolated",
+        "tau_beta_vs_mult": 0.8640987597877148
+      },
+      "jepa": {
+        "n": 15,
+        "by_mult": [
+          {
+            "strength_mult": 0.1,
+            "mean": 0.00411815078525017,
+            "std": 0.0024047815380906393,
+            "count": 3
+          },
+          {
+            "strength_mult": 0.25,
+            "mean": 0.016579324142885526,
+            "std": 0.0029336305758632455,
+            "count": 3
+          },
+          {
+            "strength_mult": 0.5,
+            "mean": 0.07379812794690305,
+            "std": 0.01274352499129695,
+            "count": 3
+          },
+          {
+            "strength_mult": 1.0,
+            "mean": 0.14368184883607615,
+            "std": 0.01345607140540771,
+            "count": 3
+          },
+          {
+            "strength_mult": 2.0,
+            "mean": 0.1481218985120254,
+            "std": 0.024890682231468432,
+            "count": 3
+          }
+        ],
+        "threshold_mult": 0.5013051072567013,
+        "threshold_note": "interpolated",
+        "tau_beta_vs_mult": 0.8640987597877148
+      },
+      "jepa_idm": {
+        "n": 15,
+        "by_mult": [
+          {
+            "strength_mult": 0.1,
+            "mean": 0.004426664544471822,
+            "std": 0.0017324988525079924,
+            "count": 3
+          },
+          {
+            "strength_mult": 0.25,
+            "mean": 0.01800381588240896,
+            "std": 0.00594434076989823,
+            "count": 3
+          },
+          {
+            "strength_mult": 0.5,
+            "mean": 0.07076091480195094,
+            "std": 0.006962736919883912,
+            "count": 3
+          },
+          {
+            "strength_mult": 1.0,
+            "mean": 0.12986976853078383,
+            "std": 0.025944289260218134,
+            "count": 3
+          },
+          {
+            "strength_mult": 2.0,
+            "mean": 0.16811898359703367,
+            "std": 0.027197197745734227,
+            "count": 3
+          }
+        ],
+        "threshold_mult": 0.5843823532733342,
+        "threshold_note": "interpolated",
+        "tau_beta_vs_mult": 0.9052463197776058
+      },
+      "ebm": {
+        "n": 15,
+        "by_mult": [
+          {
+            "strength_mult": 0.1,
+            "mean": 0.008077377077638734,
+            "std": 0.002227618730772666,
+            "count": 3
+          },
+          {
+            "strength_mult": 0.25,
+            "mean": 0.023722176242231233,
+            "std": 0.0059835899041901,
+            "count": 3
+          },
+          {
+            "strength_mult": 0.5,
+            "mean": 0.04701912949527943,
+            "std": 0.0035958727621587727,
+            "count": 3
+          },
+          {
+            "strength_mult": 1.0,
+            "mean": 0.0671459174309172,
+            "std": 0.0077610175867020926,
+            "count": 3
+          },
+          {
+            "strength_mult": 2.0,
+            "mean": 0.0768655462317576,
+            "std": 0.0065279486627379335,
+            "count": 3
+          }
+        ],
+        "threshold_mult": 0.3872772491628758,
+        "threshold_note": "interpolated",
+        "tau_beta_vs_mult": 0.8846725397826604
+      }
+    },
+    "traffic": {
+      "det": {
+        "n": 15,
+        "by_mult": [
+          {
+            "strength_mult": 0.1,
+            "mean": 0.41887087581939336,
+            "std": 0.030613222675808453,
+            "count": 3
+          },
+          {
+            "strength_mult": 0.25,
+            "mean": 0.42856006449075856,
+            "std": 0.013535916825885671,
+            "count": 3
+          },
+          {
+            "strength_mult": 0.5,
+            "mean": 0.38996138637396327,
+            "std": 0.04587209457092664,
+            "count": 3
+          },
+          {
+            "strength_mult": 1.0,
+            "mean": 0.33441047078384756,
+            "std": 0.013232789593235397,
+            "count": 3
+          },
+          {
+            "strength_mult": 2.0,
+            "mean": 0.30841035283467183,
+            "std": 0.01809072407138745,
+            "count": 3
+          }
+        ],
+        "threshold_mult": null,
+        "threshold_note": "already >= 0.5 max at the smallest multiplier (0.1): threshold below grid",
+        "tau_beta_vs_mult": -0.7612298598129867
+      },
+      "ar": {
+        "n": 15,
+        "by_mult": [
+          {
+            "strength_mult": 0.1,
+            "mean": 0.24199114150187798,
+            "std": 0.023272248342238865,
+            "count": 3
+          },
+          {
+            "strength_mult": 0.25,
+            "mean": 0.23644960648699379,
+            "std": 0.007452343507114935,
+            "count": 3
+          },
+          {
+            "strength_mult": 0.5,
+            "mean": 0.03619793624458457,
+            "std": 0.004008029379861469,
+            "count": 3
+          },
+          {
+            "strength_mult": 1.0,
+            "mean": 0.06874033989378077,
+            "std": 0.006498386042816905,
+            "count": 3
+          },
+          {
+            "strength_mult": 2.0,
+            "mean": 0.14329654556357457,
+            "std": 0.043397393854313085,
+            "count": 3
+          }
+        ],
+        "threshold_mult": null,
+        "threshold_note": "already >= 0.5 max at the smallest multiplier (0.1): threshold below grid",
+        "tau_beta_vs_mult": -0.3086066999241838
+      },
+      "diff": {
+        "n": 15,
+        "by_mult": [
+          {
+            "strength_mult": 0.1,
+            "mean": 0.1512398419095791,
+            "std": 0.01411536867818512,
+            "count": 3
+          },
+          {
+            "strength_mult": 0.25,
+            "mean": 0.14077590130260512,
+            "std": 0.050613756946613776,
+            "count": 3
+          },
+          {
+            "strength_mult": 0.5,
+            "mean": 0.08758190393378688,
+            "std": 0.05742647665602903,
+            "count": 3
+          },
+          {
+            "strength_mult": 1.0,
+            "mean": 0.11597831794099829,
+            "std": 0.01714445579405538,
+            "count": 3
+          },
+          {
+            "strength_mult": 2.0,
+            "mean": 0.15932376197738893,
+            "std": 0.01034434603071451,
+            "count": 3
+          }
+        ],
+        "threshold_mult": null,
+        "threshold_note": "already >= 0.5 max at the smallest multiplier (0.1): threshold below grid",
+        "tau_beta_vs_mult": 0.0
+      },
+      "rssm": {
+        "n": 15,
+        "by_mult": [
+          {
+            "strength_mult": 0.1,
+            "mean": -0.00014404374007486405,
+            "std": 0.00018539086478167654,
+            "count": 3
+          },
+          {
+            "strength_mult": 0.25,
+            "mean": 7.445930010863182e-06,
+            "std": 0.0002141655389138737,
+            "count": 3
+          },
+          {
+            "strength_mult": 0.5,
+            "mean": 9.309689281028076e-05,
+            "std": 0.00018541485560452577,
+            "count": 3
+          },
+          {
+            "strength_mult": 1.0,
+            "mean": 0.0010901267227324304,
+            "std": 0.00024313301148266321,
+            "count": 3
+          },
+          {
+            "strength_mult": 2.0,
+            "mean": 0.002841260023135008,
+            "std": 0.0006887307591002287,
+            "count": 3
+          }
+        ],
+        "threshold_mult": 1.1397653161109655,
+        "threshold_note": "interpolated",
+        "tau_beta_vs_mult": 0.7818036398079323
+      },
+      "jepa": {
+        "n": 15,
+        "by_mult": [
+          {
+            "strength_mult": 0.1,
+            "mean": 0.37623989393115814,
+            "std": 0.03320455072692884,
+            "count": 3
+          },
+          {
+            "strength_mult": 0.25,
+            "mean": 0.3618001478006802,
+            "std": 0.004697108006421466,
+            "count": 3
+          },
+          {
+            "strength_mult": 0.5,
+            "mean": 0.3130863664511276,
+            "std": 0.012958461561225623,
+            "count": 3
+          },
+          {
+            "strength_mult": 1.0,
+            "mean": 0.26373109425859287,
+            "std": 0.04431171588152807,
+            "count": 3
+          },
+          {
+            "strength_mult": 2.0,
+            "mean": 0.22632376581300007,
+            "std": 0.03269135238538372,
+            "count": 3
+          }
+        ],
+        "threshold_mult": null,
+        "threshold_note": "already >= 0.5 max at the smallest multiplier (0.1): threshold below grid",
+        "tau_beta_vs_mult": -0.8229511997978236
+      },
+      "jepa_idm": {
+        "n": 15,
+        "by_mult": [
+          {
+            "strength_mult": 0.1,
+            "mean": 0.3932003492096823,
+            "std": 0.032180383894761994,
+            "count": 3
+          },
+          {
+            "strength_mult": 0.25,
+            "mean": 0.3528198215077835,
+            "std": 0.01426662304652547,
+            "count": 3
+          },
+          {
+            "strength_mult": 0.5,
+            "mean": 0.29182942839885023,
+            "std": 0.039076962466576194,
+            "count": 3
+          },
+          {
+            "strength_mult": 1.0,
+            "mean": 0.25850953056642223,
+            "std": 0.037164804856226204,
+            "count": 3
+          },
+          {
+            "strength_mult": 2.0,
+            "mean": 0.23729462215579708,
+            "std": 0.018985634927701764,
+            "count": 3
+          }
+        ],
+        "threshold_mult": null,
+        "threshold_note": "already >= 0.5 max at the smallest multiplier (0.1): threshold below grid",
+        "tau_beta_vs_mult": -0.8229511997978236
+      },
+      "ebm": {
+        "n": 15,
+        "by_mult": [
+          {
+            "strength_mult": 0.1,
+            "mean": 0.001247546575170935,
+            "std": 0.0005000530195251789,
+            "count": 3
+          },
+          {
+            "strength_mult": 0.25,
+            "mean": 0.0015603778721880203,
+            "std": 0.00016034944168415787,
+            "count": 3
+          },
+          {
+            "strength_mult": 0.5,
+            "mean": 0.005509610708609285,
+            "std": 0.0015727477786049357,
+            "count": 3
+          },
+          {
+            "strength_mult": 1.0,
+            "mean": 0.015653450348476167,
+            "std": 0.0011691258308777503,
+            "count": 3
+          },
+          {
+            "strength_mult": 2.0,
+            "mean": 0.028233450237449702,
+            "std": 0.0022918875741524203,
+            "count": 3
+          }
+        ],
+        "threshold_mult": 0.9003179903512821,
+        "threshold_note": "interpolated",
+        "tau_beta_vs_mult": 0.8846725397826604
+      }
+    }
+  },
+  "provisional": false
+}
